@@ -162,7 +162,7 @@
       <EquipDelay>0.8</EquipDelay>
     </statBases>
     <equippedStatOffsets>
-      <SuppressionPower>0.1</SuppressionPower>
+      <SuppressionPower MayRequire="Ludeon.RimWorld.Ideology">0.1</SuppressionPower>
     </equippedStatOffsets>
     <apparel>
       <bodyPartGroups>
